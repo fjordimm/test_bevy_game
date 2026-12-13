@@ -10,7 +10,7 @@ use crate::game::{
     graphics::primary_material::plugin::PrimaryMaterial,
     playing_state::{
         environment_light::resources::{SkyRotationS, SkyRotationT},
-        player::{resources::PlayerMovementSettings, tags::PlayerBody},
+        player::{PlayerBody, resources::PlayerMovementSettings},
         reusable_materials::ReusableMaterials,
         sets::{DuringPlaying, DuringPlayingRunning},
         tags::PlayingStateEntity,

@@ -14,7 +14,7 @@ use crate::game::{
         },
     },
     playing_state::{
-        player::{resources::FreecamEnabled, tags::PlayerBody},
+        player::{PlayerBody, resources::FreecamEnabled},
         sets::{OnEnterPlaying, OnExitPlaying},
         tags::PrimaryCamera,
     },

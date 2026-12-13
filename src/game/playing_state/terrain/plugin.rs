@@ -12,7 +12,7 @@ use crate::game::{
     },
     playing_state::{
         game_loading::resources::GameLoadingInhibition,
-        player::tags::PlayerBody,
+        player::PlayerBody,
         sets::{DuringPlaying, OnEnterPlaying},
         tags::PlayingStateEntity,
         terrain::{

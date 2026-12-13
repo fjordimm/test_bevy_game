@@ -9,8 +9,8 @@ use crate::game::{
     graphics::primary_material::plugin::PrimaryMaterial,
     playing_state::{
         player::{
+            PlayerBody,
             resources::{FreecamEnabled, PlayerMovementSettings},
-            tags::PlayerBody,
         },
         reusable_materials::ReusableMaterials,
         sets::{DuringPlaying, DuringPlayingRunning, OnEnterPlaying},
