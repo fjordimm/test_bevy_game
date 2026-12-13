@@ -2,7 +2,9 @@
 # Todo List
 
 ## Currently Working On
-- Fix bug where physics isn't paused at the start.
+- Fix bug where physics isn't paused at the start. (Fixed?).
+- Use SubStates.
+- Port to 0.20 (actually maybe wait until 0.20.1).
 - Cheat menu.
 - First person controller.
 - Texturing?? Texturing scale thing? (no textures actually)
