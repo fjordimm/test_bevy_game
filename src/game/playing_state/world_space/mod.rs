@@ -1,9 +1,9 @@
 use bevy::{math::DVec3, prelude::*};
 
-use crate::game::playing_state::world_space::resources::{TangibleObject, WorldSpaceEntity};
+use crate::game::playing_state::world_space::tags::{TangibleObject, WorldSpaceEntity};
 
 pub mod plugin;
-pub mod resources;
+pub mod tags;
 
 /// WARNING: The inner value is left public, but do not modify it.
 #[derive(Resource)]

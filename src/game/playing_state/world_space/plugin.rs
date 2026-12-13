@@ -7,7 +7,7 @@ use crate::game::{
     playing_state::{
         player::tags::PlayerBody,
         sets::{DuringPlaying, DuringPlayingRunning, OnEnterPlaying},
-        world_space::{CoordRebasingOrigin, resources::WorldSpaceEntity},
+        world_space::{CoordRebasingOrigin, tags::WorldSpaceEntity},
     },
     util::alrms,
 };

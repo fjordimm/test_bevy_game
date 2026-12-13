@@ -23,7 +23,7 @@ use crate::game::{
     },
     playing_state::{
         cheats_menu::plugin::CheatsMenuTag, tags::PrimaryCamera,
-        world_space::resources::WorldSpaceEntity,
+        world_space::tags::WorldSpaceEntity,
     },
 };
 
