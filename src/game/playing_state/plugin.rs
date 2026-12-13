@@ -17,7 +17,6 @@ use crate::game::{
     },
     playing_state::{
         cheats_menu::plugin::CheatsMenuPlugin,
-        coord_rebasing::{plugin::CoordRebasingPlugin, world_space_transf},
         environment_light::plugin::EnvironmentLightPlugin,
         game_loading::plugin::GameLoadingPlugin,
         pause_menu::plugin::PauseMenuPlugin,
@@ -34,6 +33,7 @@ use crate::game::{
         tags::{PlayingStateEntity, PrimaryCamera},
         terrain::plugin::TerrainPlugin,
         water_layer::plugin::WaterLayerPlugin,
+        world_space::{plugin::CoordRebasingPlugin, world_space_transf},
     },
     util::{alrrs, get_entity_components},
 };

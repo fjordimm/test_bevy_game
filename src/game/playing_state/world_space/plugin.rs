@@ -5,9 +5,9 @@ use bevy::{math::DVec3, prelude::*, time::common_conditions::on_timer};
 use crate::game::{
     core::states::OverallState,
     playing_state::{
-        coord_rebasing::{CoordRebasingOrigin, WorldSpaceEntity},
         player::tags::PlayerBody,
         sets::{DuringPlaying, DuringPlayingRunning, OnEnterPlaying},
+        world_space::{CoordRebasingOrigin, WorldSpaceEntity},
     },
     util::alrms,
 };

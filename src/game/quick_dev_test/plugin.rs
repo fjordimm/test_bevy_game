@@ -9,12 +9,12 @@ use crate::game::{
     geometry::cube::cube_mesh,
     graphics::primary_material::plugin::PrimaryMaterial,
     playing_state::{
-        coord_rebasing::world_space_transf,
         environment_light::resources::{SkyRotationS, SkyRotationT},
         player::{resources::PlayerMovementSettings, tags::PlayerBody},
         reusable_materials::ReusableMaterials,
         sets::{DuringPlaying, DuringPlayingRunning},
         tags::PlayingStateEntity,
+        world_space::world_space_transf,
     },
     random::{Prng, rands::GeneralRand},
     util::alrrs,

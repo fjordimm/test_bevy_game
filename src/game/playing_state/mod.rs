@@ -1,5 +1,4 @@
 pub mod cheats_menu;
-pub mod coord_rebasing;
 pub mod environment_light;
 pub mod game_loading;
 pub mod pause_menu;
@@ -14,3 +13,4 @@ pub mod states;
 pub mod tags;
 pub mod terrain;
 pub mod water_layer;
+pub mod world_space;

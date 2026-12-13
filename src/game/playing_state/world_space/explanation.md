@@ -2,7 +2,7 @@
 
 ## Mechanics
 
-This is here mainly to combat a rendering issue with floating point imprecision from travelling out further, but it also helps with floating point imprecision in general.
+Coord rebasing exists mainly to combat a rendering issue with floating point imprecision from travelling out further, but it also helps with floating point imprecision in general.
 
 Every few seconds or so, a rebase will be performed, wherein the player will be moved to the origin, and everything else (`WorldSpaceEntity`s, which almost all `Transform`s should be) will be moved relatively. 
 

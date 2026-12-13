@@ -11,12 +11,10 @@ use crate::game::{
         water_underside_material::plugin::{WaterUndersideMaterial, water_underside_material},
     },
     playing_state::{
-        coord_rebasing::{
-            CoordRebasingOrigin, to_transf_space, to_world_space, world_space_transf,
-        },
         player::tags::PlayerBody,
         sets::{DuringPlaying, DuringPlayingRunning, OnEnterPlaying},
         tags::{PlayingStateEntity, PrimaryCamera},
+        world_space::{CoordRebasingOrigin, to_transf_space, to_world_space, world_space_transf},
     },
     util::{alrms, alrrs},
 };

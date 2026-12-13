@@ -11,7 +11,6 @@ use crate::game::{
         terrain_material::plugin::{TerrainMaterial, terrain_material},
     },
     playing_state::{
-        coord_rebasing::{CoordRebasingOrigin, to_transf_space, world_space_transf},
         game_loading::resources::GameLoadingInhibition,
         player::tags::PlayerBody,
         sets::{DuringPlaying, OnEnterPlaying},
@@ -22,6 +21,7 @@ use crate::game::{
             terrain_func::TerrainFunc,
             texture::{create_debug_terrain_texture, create_terrain_texture},
         },
+        world_space::{CoordRebasingOrigin, to_transf_space, world_space_transf},
     },
     util::{alrmo, alrms, alrrs, seed_from_u64},
 };

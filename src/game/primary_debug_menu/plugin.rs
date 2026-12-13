@@ -22,7 +22,7 @@ use crate::game::{
         },
     },
     playing_state::{
-        cheats_menu::plugin::CheatsMenuTag, coord_rebasing::WorldSpaceEntity, tags::PrimaryCamera,
+        cheats_menu::plugin::CheatsMenuTag, tags::PrimaryCamera, world_space::WorldSpaceEntity,
     },
 };
 
